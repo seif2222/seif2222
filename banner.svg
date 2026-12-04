@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0b2a3a"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f2937" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.6"/>
+  <circle cx="1040" cy="150" r="110" fill="none" stroke="url(#ac)" stroke-width="2" opacity="0.5"/>
+  <circle cx="1040" cy="150" r="70" fill="none" stroke="url(#ac)" stroke-width="2" opacity="0.8"/>
+  <path d="M1040 100 l36 14 v30 c0 24 -16 40 -36 50 c-20 -10 -36 -26 -36 -50 v-30z" fill="none" stroke="#2dd4bf" stroke-width="4"/>
+  <path d="M1024 150 l12 12 l22 -26" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f0f6fc">Saif Abozaid</text>
+  <text x="70" y="185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="url(#ac)">AI &amp; Cybersecurity Student  |  Vulnerability Research</text>
+  <text x="70" y="235" font-family="Consolas, Menlo, monospace" font-size="20" fill="#8b949e">$ building VulnForge, an LLM-assisted vulnerability scanner_</text>
+</svg>
